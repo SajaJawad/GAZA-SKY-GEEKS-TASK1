@@ -10,7 +10,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #f5f5f5;
+  background-color: #cceed39b;
 }
 
 #root {
@@ -18,14 +18,14 @@ body {
 }
 
 button {
-  border: 1px solid #ccc;
-  background-color: #fff;
+  border: 1px solid #559e65be;
+  background-color: #6ccf9c8f;
   border-radius: 4px;
   font-size: 14px;
 }
 
 button:hover:not(:disabled) {
-  background-color: #f0f0f0;
+  background-color: #17523464;
 }
 
 button:disabled {

@@ -1,4 +1,4 @@
-import axios, { AxiosError } from 'axios';
+import axios from 'axios';
 import { API_BASE_URL } from '../utils/constants';
 import { Character, Episode, ApiResponse } from '../types';
 
@@ -6,24 +6,20 @@ export const fetchCharacters = async (
   page: number = 1,
   name?: string
 ): Promise<ApiResponse<Character>> => {
-  try {
-    const params: { page: number; name?: string } = { page };
-    if (name) {
-      params.name = name;
-    }
+  const params: { page: number; name?: string } = { page };
+  if (name) {
+    params.name = name;
+  }
 
+  try {
     const response = await axios.get<ApiResponse<Character>>(
       `${API_BASE_URL}/character`,
       { params }
     );
     return response.data;
   } catch (error) {
-    if (axios.isAxiosError(error)) {
-      const axiosError = error as AxiosError;
-      if (axiosError.response?.status === 404) {
-        // No results found for search
-        return { info: { count: 0, pages: 0, next: null, prev: null }, results: [] };
-      }
+    if (axios.isAxiosError(error) && error.response?.status === 404) {
+      return { info: { count: 0, pages: 0, next: null, prev: null }, results: [] };
     }
     throw error;
   }

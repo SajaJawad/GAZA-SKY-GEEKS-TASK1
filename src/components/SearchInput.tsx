@@ -9,22 +9,22 @@ interface SearchInputProps {
 const SearchInput: React.FC<SearchInputProps> = ({
   value,
   onChange,
-  placeholder = 'Search characters...',
 }) => {
   return (
     <input
       type="text"
       value={value}
       onChange={(e) => onChange(e.target.value)}
-      placeholder={placeholder}
+      placeholder="Search characters..."
       style={{
-        padding: '10px',
-        fontSize: '16px',
+        padding: '15px',
+        fontSize: '14px',
         width: '100%',
         maxWidth: '400px',
-        borderRadius: '4px',
-        border: '1px solid #ccc',
+        borderRadius: '10px',
+        border: '1px solid #015b0a67',
         marginBottom: '20px',
+        outline: "none"
       }}
     />
   );

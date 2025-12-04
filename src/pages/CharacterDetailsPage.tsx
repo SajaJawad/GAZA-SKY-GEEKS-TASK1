@@ -37,6 +37,8 @@ const CharacterDetailsPage: React.FC = () => {
           marginBottom: '20px',
           padding: '10px 20px',
           cursor: 'pointer',
+          backgroundColor:"#0a6b2280",
+          color:"white"
         }}
       >
         ← Back to Characters
@@ -62,31 +64,31 @@ const CharacterDetailsPage: React.FC = () => {
         />
 
         <div style={{ flex: 1, minWidth: '250px' }}>
-          <h1 style={{ marginTop: 0 }}>{character.name}</h1>
+          <h1 style={{ marginTop: 0 , color:"#103d1bd9" , marginBottom:"16px" }}>{character.name}</h1>
           
-          <div style={{ marginBottom: '16px' }}>
+          <div style={{ marginBottom: '16px' , color:"#103d1bd9"}}>
             <strong>Status:</strong> {character.status}
           </div>
           
-          <div style={{ marginBottom: '16px' }}>
+          <div style={{ marginBottom: '16px' , color:"#103d1bd9" }}>
             <strong>Species:</strong> {character.species}
           </div>
           
           {character.type && (
-            <div style={{ marginBottom: '16px' }}>
+            <div style={{ marginBottom: '16px' ,  color:"#103d1bd9"}}>
               <strong>Type:</strong> {character.type}
             </div>
           )}
           
-          <div style={{ marginBottom: '16px' }}>
+          <div style={{ marginBottom: '16px' ,  color:"#103d1bd9"}}>
             <strong>Gender:</strong> {character.gender}
           </div>
           
-          <div style={{ marginBottom: '16px' }}>
+          <div style={{ marginBottom: '16px' ,  color:"#103d1bd9"}}>
             <strong>Origin:</strong> {character.origin.name}
           </div>
           
-          <div style={{ marginBottom: '16px' }}>
+          <div style={{ marginBottom: '16px' ,  color:"#103d1bd9"}}>
             <strong>Location:</strong> {character.location.name}
           </div>
         </div>
@@ -98,4 +100,3 @@ const CharacterDetailsPage: React.FC = () => {
 };
 
 export default CharacterDetailsPage;
-

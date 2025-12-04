@@ -23,10 +23,10 @@ export interface Episode {
   id: number;
   name: string;
   air_date: string;
-  episode: string;
+  episode: string; // رقم الحلقة    
   characters: string[];
   url: string;
-  created: string;
+  created: string; // وقت اضافة الشخصية
 }
 
 export interface Info {

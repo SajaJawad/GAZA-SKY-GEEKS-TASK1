@@ -17,7 +17,7 @@ const CharactersPage: React.FC = () => {
 
   const handleSearchChange = (value: string) => {
     setSearchTerm(value);
-    setPage(1); // Reset to first page when searching
+    setPage(1);
   };
 
   return (

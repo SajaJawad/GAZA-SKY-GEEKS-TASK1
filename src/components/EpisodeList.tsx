@@ -25,7 +25,7 @@ const EpisodeList: React.FC<EpisodeListProps> = ({ episodeUrls }) => {
 
   return (
     <div>
-      <h3 style={{ marginBottom: '16px' }}>Episodes ({episodes.length})</h3>
+      <h3 style={{ marginBottom: '16px' , color:"#0f3d16e4" }}>Episodes ({episodes.length})</h3>
       <ul style={{ listStyle: 'none', padding: 0 }}>
         {episodes.map((episode: Episode) => (
           <li
@@ -38,10 +38,10 @@ const EpisodeList: React.FC<EpisodeListProps> = ({ episodeUrls }) => {
               backgroundColor: '#f9f9f9',
             }}
           >
-            <div style={{ fontWeight: 'bold', marginBottom: '4px' }}>
+            <div style={{ fontWeight: 'bold', marginBottom: '4px', color:"#103d1bff"}}>
               {episode.name}
             </div>
-            <div style={{ fontSize: '14px', color: '#666' }}>
+            <div style={{ fontSize: '14px', color: '#0f3d16c4' }}>
               {episode.episode} - {episode.air_date}
             </div>
           </li>

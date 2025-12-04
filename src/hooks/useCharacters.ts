@@ -1,6 +1,5 @@
 import { useQuery } from '@tanstack/react-query';
 import { fetchCharacters, fetchCharacterById, fetchEpisodes } from '../services/api';
-import { Character, Episode } from '../types';
 
 export const useCharacters = (page: number = 1, name?: string) => {
   return useQuery({
@@ -18,7 +17,6 @@ export const useCharacter = (id: number) => {
 };
 
 export const useEpisodes = (episodeUrls: string[]) => {
-  // Extract episode IDs from URLs
   const episodeIds = episodeUrls.map((url) => {
     const match = url.match(/\/(\d+)$/);
     return match ? parseInt(match[1], 10) : null;
